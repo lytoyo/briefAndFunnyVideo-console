@@ -1,0 +1,1 @@
+function g(n){const t=new Date(n),a=t.getFullYear(),e=String(t.getMonth()+1).padStart(2,"0"),r=String(t.getDate()).padStart(2,"0"),o=String(t.getHours()).padStart(2,"0"),s=String(t.getMinutes()).padStart(2,"0"),d=String(t.getSeconds()).padStart(2,"0");return`${a}-${e}-${r} ${o}:${s}:${d}`}export{g as d};
